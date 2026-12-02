@@ -1,5 +1,35 @@
 [
   {
+    "id": "20261202-958053f8bf67a402",
+    "title": "多项式",
+    "category": "题解",
+    "date": "2026-12-02",
+    "excerpt": "多项式取模 给定一个 n 次多项式 A 和 m 次多项式 B，求 A \\bmod B。 设 A = BQ+R,deg(R) < m。考虑先求出 B，然后 R=A-BQ。 先把 x 换成 1/x，x^nA(1/x)=x^m B(1/x)\\cdot x^{n-m}Q(1/x)+x^n",
+    "file": "posts/20261202-958053f8bf67a402.md",
+    "length": 1242,
+    "revision": "8e20737fc1dc51edadfeb7dd458d05a7e49d754df2fb2344079ff50fdfdf37b5"
+  },
+  {
+    "id": "20261202-7f39ffb8cf8b516f",
+    "title": "线性代数",
+    "category": "题解",
+    "date": "2026-12-02",
+    "excerpt": "高斯消元 用于解齐次线性方程组，直接每次找一个非零元消即可。时间复杂度 O(n^3)。 CF963E 考虑 DP，容易列出转移式 f_{i,j}=p_1f_{i-1,j}+p_2f_{i,j-1}+p_3f_{i+1,j}+p_4f_{i,j+1}+1，边界就是 i^2+j^2R",
+    "file": "posts/20261202-7f39ffb8cf8b516f.md",
+    "length": 1696,
+    "revision": "18f72cde405039f1b90526b1ef456e8f34b3a2c0d140b70f053ec8b3dd0bb81a"
+  },
+  {
+    "id": "20261202-557b7a716f82887a",
+    "title": "P5606 小 K 与毕业旅行",
+    "category": "题解",
+    "date": "2026-12-02",
+    "excerpt": "题意 给定一个长度为 n 的数组 a，求有多少种 a 的重排使得 a_i \\cdot a_{i+1} \\le w。 n \\le 5 \\times 10^4，|a_i|,w \\le 10^9 思路 先把 a_i 的正负分开，两部分拼接一定合法，设 f_k 为正数恰好分成 k 段的方",
+    "file": "posts/20261202-557b7a716f82887a.md",
+    "length": 4127,
+    "revision": "da008b5aee04867d15cf9f91f6d70d73022f06e70edcc897b7741da413457e85"
+  },
+  {
     "id": "20261201-03c92984dcca6134",
     "title": "P6624 [省选联考 2020 A 卷] 作业题",
     "category": "题解",

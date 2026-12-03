@@ -1,8 +1,18 @@
 [
   {
+    "id": "20261203-838ffd71db70130f",
+    "title": "CF1332G No Monotone Triples",
+    "category": "题解",
+    "date": "2026-12-03",
+    "excerpt": "题意 给定一个长度为 n 的序列 a，m 次查询 [l,r] 内最长的一个子序列使得不存在 i<j<k 满足 a_i\\le a_j \\le a_k\\lor a_i\\ge a_j \\ge a_k。 n,m\\le 2\\times 10^5 思路 容易观察到答案 \\le 4，判断答案是",
+    "file": "posts/20261203-838ffd71db70130f.md",
+    "length": 2362,
+    "revision": "5a1dc585ac1be052486cfcc5e9f58622c4afe2b4feed1c6e1fca940e41ccb6b3"
+  },
+  {
     "id": "20261202-958053f8bf67a402",
     "title": "多项式",
-    "category": "题解",
+    "category": "算法笔记",
     "date": "2026-12-02",
     "excerpt": "多项式取模 给定一个 n 次多项式 A 和 m 次多项式 B，求 A \\bmod B。 设 A = BQ+R,deg(R) < m。考虑先求出 B，然后 R=A-BQ。 先把 x 换成 1/x，x^nA(1/x)=x^m B(1/x)\\cdot x^{n-m}Q(1/x)+x^n",
     "file": "posts/20261202-958053f8bf67a402.md",
@@ -12,7 +22,7 @@
   {
     "id": "20261202-7f39ffb8cf8b516f",
     "title": "线性代数",
-    "category": "题解",
+    "category": "算法笔记",
     "date": "2026-12-02",
     "excerpt": "高斯消元 用于解齐次线性方程组，直接每次找一个非零元消即可。时间复杂度 O(n^3)。 CF963E 考虑 DP，容易列出转移式 f_{i,j}=p_1f_{i-1,j}+p_2f_{i,j-1}+p_3f_{i+1,j}+p_4f_{i,j+1}+1，边界就是 i^2+j^2R",
     "file": "posts/20261202-7f39ffb8cf8b516f.md",

@@ -26,8 +26,8 @@
     "date": "2026-12-06",
     "excerpt": "题意 给出 n,m 求下列式子的值 ： \\sum\\limits_{i=1}^n\\sum\\limits_{j=1}^m \\varphi\\left(\\dfrac{{\\rm lcm}(i,j)}{\\gcd(i,j)}\\right) \\bmod 23333 n,m,T \\le 5 \\ti",
     "file": "posts/20261206-4f8e8eea3e6c48fa.md",
-    "length": 3062,
-    "revision": "b1f38dbdf290ba84b3dd11fffe12d41008d49036c4dfc66ebaa73f3397d9007b"
+    "length": 3080,
+    "revision": "bf6e10f8cf12a30e0102518d1e83daeba67ef04fdeebe3ec087da5bd0b761d9f"
   },
   {
     "id": "20261206-a9ee83fab760cbbe",

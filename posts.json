@@ -1,5 +1,35 @@
 [
   {
+    "id": "20261206-284c923ac7f52b6e",
+    "title": "P4321 随机漫游",
+    "category": "题解",
+    "date": "2026-12-06",
+    "excerpt": "题意 给定一张 N 个点、E 条边的无向连通简单图。 M 次询问，每次给定一个点集 S 和起点 s。 从 s 出发，每一步等概率随机选择一个相邻点走过去，求访问 S 中所有点至少一次所需的期望步数。 答案对 998244353 取模。 N\\le 18,\\ M\\le 10^5。 思",
+    "file": "posts/20261206-284c923ac7f52b6e.md",
+    "length": 2359,
+    "revision": "612611b8dc78dc155d9392b94756aa2d4e7bbde1e92bdce431a7047bf1b88623"
+  },
+  {
+    "id": "20261206-7efd66a00d0710d4",
+    "title": "# P3706 [SDOI2017] 硬币游戏",
+    "category": "题解",
+    "date": "2026-12-06",
+    "excerpt": "题意 给定 n 个两两不同、长度均为 m 的 01 串。 每次独立等概率生成一个 0 或 1，追加到序列末尾。当任意一个给定串首次作为连续子串出现时，立即停止。 求每个给定串最先出现的概率。 1\\le n,m\\le 300，绝对误差不超过 10^{-6}。 思路 这题跟 P454",
+    "file": "posts/20261206-7efd66a00d0710d4.md",
+    "length": 1920,
+    "revision": "3337e1c7a5a1fa11581792610fbb49f4b12435322680a0fadeddcf84fcccbb67"
+  },
+  {
+    "id": "20261206-4f8e8eea3e6c48fa",
+    "title": "P5572 [CmdOI2019] 简单的数论题",
+    "category": "题解",
+    "date": "2026-12-06",
+    "excerpt": "题意 给出 n,m 求下列式子的值 ： \\sum\\limits_{i=1}^n\\sum\\limits_{j=1}^m \\varphi\\left(\\dfrac{{\\rm lcm}(i,j)}{\\gcd(i,j)}\\right) \\bmod 23333 n,m,T \\le 5 \\ti",
+    "file": "posts/20261206-4f8e8eea3e6c48fa.md",
+    "length": 3062,
+    "revision": "b1f38dbdf290ba84b3dd11fffe12d41008d49036c4dfc66ebaa73f3397d9007b"
+  },
+  {
     "id": "20261206-a9ee83fab760cbbe",
     "title": "P4548 [CTSC2006] 歌唱王国",
     "category": "题解",

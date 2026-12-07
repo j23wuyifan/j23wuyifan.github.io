@@ -1,443 +1,33 @@
 [
   {
-    "id": "20261206-284c923ac7f52b6e",
-    "title": "P4321 随机漫游",
+    "id": "20261207-4cdbcad21418541e",
+    "title": "P4708 画画",
     "category": "题解",
-    "date": "2026-12-06",
-    "excerpt": "题意 给定一张 N 个点、E 条边的无向连通简单图。 M 次询问，每次给定一个点集 S 和起点 s。 从 s 出发，每一步等概率随机选择一个相邻点走过去，求访问 S 中所有点至少一次所需的期望步数。 答案对 998244353 取模。 N\\le 18,\\ M\\le 10^5。 思",
-    "file": "posts/20261206-284c923ac7f52b6e.md",
-    "length": 2359,
-    "revision": "612611b8dc78dc155d9392b94756aa2d4e7bbde1e92bdce431a7047bf1b88623"
+    "date": "2026-12-07",
+    "excerpt": "题意 给定 n，求有多少个本质不同的 n 个点的无向简单图，使得每个点的度数均为偶数。 同构的图视为同一种，允许存在孤立点。 n\\le 50，答案对 998244353 取模。 思路 首先搜索出每个置换环的长度 a1\\dots a_m，\\sum_{i=1}^ma_i=n。 然后考",
+    "file": "posts/20261207-4cdbcad21418541e.md",
+    "length": 1567,
+    "revision": "133fb986d73eb086141138299b202a2392dfeb0f1747f5917c73bfc1d9d43a86"
   },
   {
-    "id": "20261206-7efd66a00d0710d4",
-    "title": "# P3706 [SDOI2017] 硬币游戏",
-    "category": "题解",
-    "date": "2026-12-06",
-    "excerpt": "题意 给定 n 个两两不同、长度均为 m 的 01 串。 每次独立等概率生成一个 0 或 1，追加到序列末尾。当任意一个给定串首次作为连续子串出现时，立即停止。 求每个给定串最先出现的概率。 1\\le n,m\\le 300，绝对误差不超过 10^{-6}。 思路 这题跟 P454",
-    "file": "posts/20261206-7efd66a00d0710d4.md",
-    "length": 1920,
-    "revision": "3337e1c7a5a1fa11581792610fbb49f4b12435322680a0fadeddcf84fcccbb67"
-  },
-  {
-    "id": "20261206-4f8e8eea3e6c48fa",
-    "title": "P5572 [CmdOI2019] 简单的数论题",
-    "category": "题解",
-    "date": "2026-12-06",
-    "excerpt": "题意 给出 n,m 求下列式子的值 ： \\sum\\limits_{i=1}^n\\sum\\limits_{j=1}^m \\varphi\\left(\\dfrac{{\\rm lcm}(i,j)}{\\gcd(i,j)}\\right) \\bmod 23333 n,m,T \\le 5 \\ti",
-    "file": "posts/20261206-4f8e8eea3e6c48fa.md",
-    "length": 3080,
-    "revision": "bf6e10f8cf12a30e0102518d1e83daeba67ef04fdeebe3ec087da5bd0b761d9f"
-  },
-  {
-    "id": "20261206-a9ee83fab760cbbe",
-    "title": "P4548 [CTSC2006] 歌唱王国",
-    "category": "题解",
-    "date": "2026-12-06",
-    "excerpt": "题意 每次从 [1,n] 中独立等概率随机生成一个整数，追加到序列末尾。 给定 t 个模式串，对于每个模式串 s_i，独立求出其第一次作为连续子串出现时，生成序列的期望长度。 答案对 10^4 取模，不足四位补前导零。 n,m_i\\le 10^5,\\ t\\le 50。 思路 考虑",
-    "file": "posts/20261206-a9ee83fab760cbbe.md",
-    "length": 1079,
-    "revision": "3d50a218a422078a20e66be747f304974992b0f20ef6614b36535614a643ea49"
-  },
-  {
-    "id": "20261205-b58bfda92a4f312a",
-    "title": "P2162 [SHOI2007] 宝石纪念币",
-    "category": "题解",
-    "date": "2026-12-05",
-    "excerpt": "题意 给定一个奇数 n，用 17 种颜色对一个长度为 n 的环染色，要求每种颜色至少出现一次。 旋转后相同的染色方案视为相同，翻转则不算。 求本质不同的染色方案数，对 10^{120} 取模，输出时补足 120 位。 1\\le n<10^9。 思路 ~~Pólya 板子为啥评黑。",
-    "file": "posts/20261205-b58bfda92a4f312a.md",
-    "length": 2811,
-    "revision": "c7e1507e79a8cc6f253fc61e5e64c5f798945138ad59f11d9e1538f7782bc3db"
-  },
-  {
-    "id": "20261122-7da94dbc29cb5094",
-    "title": "P4240 毒瘤之神的考验",
-    "category": "题解",
-    "date": "2026-11-22",
-    "excerpt": "题意 T 次询问 \\left( \\sum_{i=1}^n \\sum_{j=1}^m \\varphi(ij) \\right)\\! \\bmod 998244353 n, m \\le 10^5, T \\le 10^4 思路 简单题。 设 d = (i,j)，有 \\varphi(ij)=",
-    "file": "posts/20261122-7da94dbc29cb5094.md",
-    "length": 3389,
-    "revision": "4b6f6d3740bc0675fa54065d0ae1d37777d0503b9fc414286d3e5c43707e7b1b"
-  },
-  {
-    "id": "20261115-4b8ca3b41dde29a3",
-    "title": "P13242 「2.48sOI R1」你的名字",
-    "category": "题解",
-    "date": "2026-11-15",
-    "excerpt": "题意 给定 (s_i,a_i)_{i=1}^{n} 和字符串 t。每次询问 (l_1,r_1,l_2,r_2)，求 \\sum_{i=l_1}^{r_1} \\operatorname{occ}\\!\\left(s_i,\\,t[l_2,r_2]\\right) \\cdot \\min_{l",
-    "file": "posts/20261115-4b8ca3b41dde29a3.md",
-    "length": 7390,
-    "revision": "0c388c70e7d17b8ac90497c9405193a962f4c62f4e2bd4f3c583df7d2732fcc4"
-  },
-  {
-    "id": "20261025-1a7df46e0c4f1598",
-    "title": "[SNOI2024] 公交线路",
-    "category": "题解",
-    "date": "2026-10-25",
-    "excerpt": "题意 给定一棵 n 个点的树，可以选择若干条端点不同的简单路径作为公交线路。 乘坐一条线路，可以在这条路径上的任意两点之间移动。要求任意两点之间都能通过至多两条线路（即最多换乘一次）到达。 求满足条件的线路集合数量，对 998244353 取模。n\\le 3000。 思路 记 u",
-    "file": "posts/20261025-1a7df46e0c4f1598.md",
-    "length": 2937,
-    "revision": "fb667a129fb40a399930eba5b6d445d0401676128dacec65c53c8dc42ee91530"
-  },
-  {
-    "id": "20261024-01d225a0f2760385",
-    "title": "[NOI2018] 你的名字",
-    "category": "题解",
-    "date": "2026-10-24",
-    "excerpt": "题意 给定一个字符串 S，有 Q 次询问。 每次给出字符串 T 和区间 [l,r]，求 T 中有多少个本质不同的非空子串，没有在 S[l\\ldots r] 中出现过。 其中，本质不同指字符串内容不同，相同子串出现多次只算一次。 数据范围：|S|\\le 5\\times10^5，Q\\",
-    "file": "posts/20261024-01d225a0f2760385.md",
-    "length": 3832,
-    "revision": "e428fe02ab349645b1b16cbb5d3ef0c9ac1056b326e8232f428f87185752b2a0"
-  },
-  {
-    "id": "20261023-b175c16a118f421a",
-    "title": "[HEOI2016/TJOI2016] 字符串",
-    "category": "题解",
-    "date": "2026-10-23",
-    "excerpt": "题意 给定一个长为 n 的字符串，m 次询问 s[a..b] 的所有子串和 s[c..d] 的最长公共前缀的最大值。 1 \\le n, m \\le 10^5 思路 二分答案，转为判定 s[c..c+mid-1] 是否在 s[a..b] 中出现过。建出 SAM，倍增跳父亲找到 s[",
-    "file": "posts/20261023-b175c16a118f421a.md",
-    "length": 2696,
-    "revision": "8e309236e550d6ac25f026f0198c2e952cf3a35173bfb0c365f5e8a9aa6170d4"
-  },
-  {
-    "id": "5b874d8c-f05a-416d-81fb-4f0770d5fa9b",
-    "title": "[ZJOI2022] 树",
-    "category": "题解",
-    "date": "2026-10-23",
-    "excerpt": "题意 求有多少种两棵树满足，第一棵树的 fa_i < i，第二棵树的 fa_i i，且每个点恰好在其中一棵树内是叶子。答案对 M 取模。 思路 设 f(S) 为第一棵树非叶子结点集合为 S 的方案数，g(S) 为第二棵树的。那么： ans = \\sum_{S \\cup T = {",
-    "file": "posts/5b874d8c-f05a-416d-81fb-4f0770d5fa9b.md",
-    "length": 1938,
-    "revision": "6bb5b4774ad50d600a7d11e37ac7de278edba790523b771c08f29760575f3353"
-  },
-  {
-    "id": "hello-world",
-    "title": "你好，世界！",
-    "category": "生活随记",
-    "date": "2026-10-23",
-    "excerpt": "这是我的第一篇博客。在这里记录算法、题解与学习生活，慢慢积累自己的小小宇宙。",
-    "file": "posts/hello-world.md",
-    "length": 90,
-    "revision": "82acbfc82d1bb2788a702c681f4c1e008d60ee9a5661875d0dbd88647ffb83c9"
-  },
-  {
-    "id": "20261023-8334b9631acc59c4",
-    "title": "P11959 「ZHQOI R1」诗歌",
-    "category": "题解",
-    "date": "2026-10-23",
-    "excerpt": "思路 注意到一个字符串是动听的充要条件是对于所有的 s_i = s_j，j - i \\ge m + 3。我们可以对每个 x \\in U 分别计算答案。考虑 DP，设计状态 f_i 表示 i + 1 可以填 x 的方案数。转移考虑是不是 i+1 才刚刚能填 x，若之前就能填 x，有",
-    "file": "posts/20261023-8334b9631acc59c4.md",
-    "length": 1348,
-    "revision": "433f0299c8bd93396c68354c46822c12e3140ccad864035a353dcd75b8152a5c"
-  },
-  {
-    "id": "20261024-21647fed9223ed2a",
-    "title": "P9197 [JOI Open 2016] 摩天大楼 / Skyscraper",
-    "category": "题解",
-    "date": "2026-10-24",
-    "excerpt": "题意 将互不相同的 N 个整数 A_1, A_2, \\cdots, A_N 按照一定顺序排列。 假设排列为 f_1, f_2, \\cdots, f_N，要求：| f_1 - f_2| + | f_2 - f_3| + \\cdots + | f_{N-1} - f_N| \\leq ",
-    "file": "posts/20261024-21647fed9223ed2a.md",
-    "length": 1619,
-    "revision": "4e5bc09d79b31294c86148f255453fa6cad6cf8f764953927b910a7c6aa2abd7"
-  },
-  {
-    "id": "20261107-e1dfd6b4103a5510",
-    "title": "P5519 [MtOI2019] 埋骨于弘川",
-    "category": "题解",
-    "date": "2026-11-07",
-    "excerpt": "题意 定义 f(x,y) = \\begin{cases} 2 & , x=1 \\\\ 2^x& , 2\\le x \\le 42,y = 0 \\\\ \\prod\\limits_{i=1}^{42} f(x-i,y)^i & , x \\ge 43,y = 0 \\\\ f(x-1,y)f(x",
-    "file": "posts/20261107-e1dfd6b4103a5510.md",
-    "length": 4299,
-    "revision": "0c248c73b35b93dbf52833e604935c786893f09a9f113bb212835a56b82b5ec6"
-  },
-  {
-    "id": "20261107-a75779514e09b56c",
-    "title": "常系数齐次线性递推",
+    "id": "20261207-7c120282a5696bf0",
+    "title": "Burnside 和 Pólya 定理",
     "category": "算法笔记",
-    "date": "2026-11-07",
-    "excerpt": "思路 设生成函数 A(x)=\\sum_{i\\ge0}a_ix^i，令 Q(x)=1-\\sum_{i=1}^k f_ix^i 由递推式，对 i\\ge k 有 [x^i](A(x)Q(x))=0。因此 A(x)=P(x)/Q(x)，其中分子只需用初值计算： P(x)=\\left(\\s",
-    "file": "posts/20261107-a75779514e09b56c.md",
-    "length": 2615,
-    "revision": "c516f13a8de3c2932b634515c536253771ae514d73217935db26fc340886a3ff"
+    "date": "2026-12-07",
+    "excerpt": "Burnside 定理 Burnside 定理是求一些同构的题目的工具，具体来说： 设 S 是所有方案的集合，G 是所有变换的集合，则方案数为 ans=\\frac 1{|G|}\\sum_{g\\in G} |\\operatorname{Fix}(g)| \\operatorname{",
+    "file": "posts/20261207-7c120282a5696bf0.md",
+    "length": 872,
+    "revision": "5a52d3c10d15ef8bda24e5a343e38c1c82688c9f3f30d9c14fba475cf8415bd0"
   },
   {
-    "id": "20261107-7da63bab232b4d92",
-    "title": "P5850 calc加强版",
+    "id": "20261207-437ae48f95d22c64",
+    "title": "P5853 [USACO19DEC] Tree Depth P",
     "category": "题解",
-    "date": "2026-11-07",
-    "excerpt": "题意 给定 k,m，对于每个 n=1,\\ldots,m： 从 1,\\ldots,k 中选出 n 个互不相同的数并排列，求所有这些序列的元素乘积之和，对 998244353 取模。 m \\le 5 \\times 10^5,k < 998244353 思路 简单题。 先把序列变无序，",
-    "file": "posts/20261107-7da63bab232b4d92.md",
-    "length": 1386,
-    "revision": "eb2aab2c8e6e09395d2195d7c67c75c90d2574b5f5cea5ffc1f0ed7f9189af24"
-  },
-  {
-    "id": "20261106-b14a8ccde815b848",
-    "title": "CF923E Perpetual Subtraction",
-    "category": "题解",
-    "date": "2026-11-06",
-    "excerpt": "题意 最初黑板上写有一个数字 x。你需要重复以下操作若干次： 1. 取下当前黑板上的数字 x 并擦除； 2. 从区间 [0,x]（包含 x）中均匀随机选择一个整数，并将其写在黑板上。 给定初始数字的概率分布和操作次数，求经过 m 次操作后，最终数字的概率分布。 n \\le 10^",
-    "file": "posts/20261106-b14a8ccde815b848.md",
-    "length": 1540,
-    "revision": "58becf3ee391db179a2a9b1b0ec41af15a876f4b972eb799b06a15fc086dc67e"
-  },
-  {
-    "id": "20261106-5d5d127be6e3027b",
-    "title": "CF891E Lust",
-    "category": "题解",
-    "date": "2026-11-06",
-    "excerpt": "题意 给定 n 个数，进行 k 次操作。 每次等概率随机选一个位置 x，将其余所有数的乘积加入答案，然后令 a_x 减 1。 求最终答案的期望，对 10^9+7 取模。 n \\le 5\\times 10^3,k \\le 10^9 思路 观察一次操作乘积的变化： \\prod_i a",
-    "file": "posts/20261106-5d5d127be6e3027b.md",
-    "length": 1438,
-    "revision": "30ffd146899f3d8cfd6e204f4b614f0b1106c8e61f9b68dd546c5c2371820887"
-  },
-  {
-    "id": "20261106-bede6cc68032a52e",
-    "title": "P6633 [ZJOI2020] 抽卡",
-    "category": "题解",
-    "date": "2026-11-06",
-    "excerpt": "题意 有 m 种卡牌，编号为 a_1,\\dots,a_m。 每次独立、等概率抽到其中一种，重复抽到不增加已有卡牌。 不断抽卡，直到拥有的卡牌中包含 k 个连续整数编号，求抽卡次数的期望，对 998244353 取模。 1 \\le m \\le 2×10^5,1 \\le a_i \\l",
-    "file": "posts/20261106-bede6cc68032a52e.md",
-    "length": 3656,
-    "revision": "979cf364725889e4bbf42f7d1bac363aa2807a5fa45cd410dae0cd933ec60352"
-  },
-  {
-    "id": "20261106-18fefe0478af46ed",
-    "title": "CF623E Transforming Sequence",
-    "category": "题解",
-    "date": "2026-11-06",
-    "excerpt": "题意 给定 n,k，求有多少个长度为 n 的序列，满足每个 a_i\\in[1,2^k-1]，且序列 a 的前缀按位或严格递增。答案对 10^9+7 取模。 n, k \\le 3 \\times 10^4 思路 www，sxy 说这题太直接了。我还不会做。 n k 必然无解。 设 f",
-    "file": "posts/20261106-18fefe0478af46ed.md",
-    "length": 3050,
-    "revision": "16ab8c6c434bc4528dc6268d0c20d02d5822017ff07f2276551d0c7f8244d7f9"
-  },
-  {
-    "id": "20261106-ccf6ec8af5fd861f",
-    "title": "CF755G PolandBall and Many Other Balls",
-    "category": "题解",
-    "date": "2026-11-06",
-    "excerpt": "题意 给定一排 n 个球。从中选出恰好 m 个互不重叠的组，每组包含一个球或两个相邻的球，允许有球不被选。对每个 m=1,2,\\ldots,k，求分组方案数，答案对 998244353 取模。 n \\le 10^9,k<2^{15} 思路 设计 DP 状态 f_{i,j} 表示前",
-    "file": "posts/20261106-ccf6ec8af5fd861f.md",
-    "length": 1147,
-    "revision": "47353af73df0bf7bb34cfa2e4a4fde6a87d24e2da54f9fc795a9740ab04efa78"
-  },
-  {
-    "id": "20261029-231b046a52d3a787",
-    "title": "P17505 [ICPC 2026 Wuhan I] Iroha and the Kingdom of Construction",
-    "category": "题解",
-    "date": "2026-10-29",
-    "excerpt": "题意 给定一个长度为 2n 的随机序列，其中 1\\sim n 各出现两次。 按顺序将每个数放入至多 260 个栈中的一个。之后，每次可以选择两个不同的栈，若栈顶相同，就同时弹出。 构造每个数所属的栈，使所有数最终都能被消除。只需输出分配方案，无需输出消除过程。 n\\le 5\\ti",
-    "file": "posts/20261029-231b046a52d3a787.md",
-    "length": 1255,
-    "revision": "58aacac3d510b66a9bedda55f0b39303a4c1b8490d00ac0583477a8448f7edb8"
-  },
-  {
-    "id": "20261028-d6dde2a5bd544dcb",
-    "title": "P11695 [JRKSJ ExR] 昼寝",
-    "category": "题解",
-    "date": "2026-10-28",
-    "excerpt": "题意 给定 n,m，你需要维护一个 [1,n) 的数轴上区间的初始为空的可重集合，支持三种操作共 m 次： 1. 插入一个区间 [l,r)。 2. 删除第 t 次操作插入的区间。 3. 给出一个区间 [l,r)，判断当前可重集合是否存在一个子集，使得子集中所有区间的并恰好是 [l",
-    "file": "posts/20261028-d6dde2a5bd544dcb.md",
-    "length": 5522,
-    "revision": "54578f57661af0acc8adaaa6b7a7be2b348e91c500230e3ff88a631fa3ca5e41"
-  },
-  {
-    "id": "20261028-66d49a8ffec1930c",
-    "title": "P17786 小糸侑不是罪过",
-    "category": "题解",
-    "date": "2026-10-28",
-    "excerpt": "题意 给定 n 个带权点，枚举所有满足 根为 1，且每个点的父亲编号小于自身编号 的树。 对每棵树，每个非叶子节点只保留通向编号最大的儿子的边，将树拆成若干条链。 每条链的权值为 \\sum_{x\\text{ 在链上}}(val_x+1), 整棵树的价值为所有链的权值之积。 求所有",
-    "file": "posts/20261028-66d49a8ffec1930c.md",
-    "length": 2122,
-    "revision": "1b1e560aa64ffa473e6a4a5e38f487c42043ab7774658935aa992fe02e65af3a"
-  },
-  {
-    "id": "20261028-8345f13d62a6c276",
-    "title": "P8323 『JROI-4』傀影与猩红孤钻",
-    "category": "题解",
-    "date": "2026-10-28",
-    "excerpt": "题意 给定一个 d 层的有向图，边只从第 i 层连向第 i+1 层，重边只算一次。 每个点 u 对应一个多项式 F_u(x)。第一层的多项式已知，次数不超过 2；其余点满足 F_u(x)=\\sum_{v\\to u}\\bigl(F_v(x^2)\\bigr)^2. 每次询问给出 u,",
-    "file": "posts/20261028-8345f13d62a6c276.md",
-    "length": 2334,
-    "revision": "982228f71c7079a31258bc23b1fd71a97203b11ca20a88e1c4045b5972bf00c9"
-  },
-  {
-    "id": "20261027-44c36f3850f33e28",
-    "title": "P17788 樽见不是罪过",
-    "category": "题解",
-    "date": "2026-10-27",
-    "excerpt": "题意 给定 n,k 和数组 x_0,\\dots,x_{k-1}。 枚举所有长度不限的正整数序列 A，要求： - 元素之和为 n； - A_i 是 x_{i\\bmod k} 的二进制子集。 每个序列的贡献为首尾相接后，所有相邻两数之和的乘积： \\prod_{i=0}^{|A|-1}",
-    "file": "posts/20261027-44c36f3850f33e28.md",
-    "length": 2485,
-    "revision": "390a921d3ff0447e24a762f273d3833cd1411e526a745ce3421a27a837c5e267"
-  },
-  {
-    "id": "20261026-bccc158a62ccc617",
-    "title": "P16500 【MX-S14-T3】「KWOI R2」XOR and Sum of Subsets",
-    "category": "题解",
-    "date": "2026-10-26",
-    "excerpt": "题意 给定 n 和序列 a_{0\\sim 2^n-1}，q 次询问，每次给出一个大小为 k 的可重集 S，求： \\sum_{T\\sube S}a_{\\bigoplus_{x\\in T}x} 答案对 998244353 取模。 - 1\\le n\\le 20； - 1\\le q\\le",
-    "file": "posts/20261026-bccc158a62ccc617.md",
-    "length": 3332,
-    "revision": "025c404e1090422ed80f023261206520d413c1bda7f48b33b19fde93ea3e07c3"
-  },
-  {
-    "id": "20261113-c810d3a014524aaa",
-    "title": "P17610 「RiOI-8」月代 ユキ",
-    "category": "题解",
-    "date": "2026-11-13",
-    "excerpt": "题意 给定 n 个互不相同的正整数，求所有子集的最小公倍数 \\operatorname{lcm} 共有多少种不同的值。空集的 \\operatorname{lcm} 规定为 1。 每组数据输出答案对 10^9+7 取模的结果。 T\\le 10，n,a_i\\le 1600 思路 这题",
-    "file": "posts/20261113-c810d3a014524aaa.md",
-    "length": 4414,
-    "revision": "29731453478f5be739310d29a4c258c06ca18506f5f7e8e789c5ff10bf8c4ddb"
-  },
-  {
-    "id": "20261113-1bf52421e8415cef",
-    "title": "P17598 「RiOI-8」二階堂 ヒロ",
-    "category": "题解",
-    "date": "2026-11-13",
-    "excerpt": "题意 给定长度为 n 的序列 a 和一个 n\\times n 的 01 矩阵 F。每次询问区间 [l,r]，求其中有多少个有序下标对 (i,j) 满足 F_{a_i,a_j}=1。 允许 i=j。当 i\\ne j 时，(i,j) 和 (j,i) 分别判断，因为 F 可能不对称。 ",
-    "file": "posts/20261113-1bf52421e8415cef.md",
-    "length": 3257,
-    "revision": "49f1aaa693f12a1beb8e9dc5b9655295c4db9160fab807775d54c207dbbe5240"
-  },
-  {
-    "id": "20261113-8bf61fe153dfbeb9",
-    "title": "P17603 「RiOI-8」宝生 マーゴ",
-    "category": "题解",
-    "date": "2026-11-13",
-    "excerpt": "题意 给定长度为 n 的序列 b，其中 0 表示通配符。另有一个随机序列 a，每个 a_i 独立等概率取 1\\sim m 中的整数。 你只能根据 b 选出若干个互不相交的长度为 m 的区间。若某个所选区间内的 a_i 恰好构成 1\\sim m 的一个排列，且所有非零的 b_i 都",
-    "file": "posts/20261113-8bf61fe153dfbeb9.md",
-    "length": 3296,
-    "revision": "bef81b57dd3266a809034a95dd1950705d31d70b22fc77aadf7ba7cd86162bed"
-  },
-  {
-    "id": "20261111-91eb09db76de0f41",
-    "title": "P11691 [Ynoi Hard Round 2025] 《十字神名的预言者》慈悲（色彩）",
-    "category": "题解",
-    "date": "2026-11-11",
-    "excerpt": "题意 有 n 个带权点和 m 个按编号排列的半平面。每次询问 [l,r]，求同时满足第 l 到第 r 个半平面限制的所有点的权值和。权值是黑盒 Data，所有询问合计最多调用 4\\times10^7 次加减法。 n \\le 2\\times 10^5,m \\le 10^4,q \\l",
-    "file": "posts/20261111-91eb09db76de0f41.md",
-    "length": 7106,
-    "revision": "7d2705e7eea9ab673fe0533e05383da1b7af72fb604d918d2eaead9a869ec38d"
-  },
-  {
-    "id": "20261109-7d563e31c8d1cf26",
-    "title": "P17858 「GLR-R5」处暑 / defervit",
-    "category": "题解",
-    "date": "2026-11-09",
-    "excerpt": "题意 给定一个 n\\times m 的网格，每格有颜色和权值，初始权值均为 0。颜色相同且四连通的格子构成一个连通块。 支持 q 次操作： 1. 修改某个格子的颜色，权值不变。 2. 将某个格子所在连通块的所有点权增加 z。 3. 查询某个格子所在连通块的点权和。 4. 查询第 ",
-    "file": "posts/20261109-7d563e31c8d1cf26.md",
-    "length": 4623,
-    "revision": "19e7a42ca77045166d3213bb17ddcd32097d661ea7c6797dddfd9277760b23d9"
-  },
-  {
-    "id": "20261120-fdce7a405c3b59ab",
-    "title": "代码源 NOIP Day 9",
-    "category": "题解",
-    "date": "2026-11-20",
-    "excerpt": "T1 题意 给定一个 n\\times m 的方向网格，每个大写字母所在的格子有一个未点亮的光点。 每个光点可以在第 1 到 10^9 秒中任选一秒点亮，从下一秒起，每秒按当前格的方向走一步，永远移动。要求任何一秒移动和点亮结束后，同一格至多有一个已点亮的光点，两个光点同时交换位置",
-    "file": "posts/20261120-fdce7a405c3b59ab.md",
-    "length": 11640,
-    "revision": "77d942ae1a69466365bcc480574d9ac7d72660e6dc6a3e34fa3d1e04e3a6ac91"
-  },
-  {
-    "id": "20261120-3dc8872364d01124",
-    "title": "P10656 [ROI 2017] 学习轨迹 (Day 2)",
-    "category": "题解",
-    "date": "2026-11-20",
-    "excerpt": "题意 给定一棵 n 个点的树和一条有 m 个点的链。树和链上的每个点均有一个颜色和一个非负点权。 保证树上所有点的颜色两两不同，链上所有点的颜色也两两不同；树与链之间可以出现相同颜色。 你需要在树上选择一条简单路径，并在链上选择一段连续区间。两者都可以为空。要求选择的所有点的颜色",
-    "file": "posts/20261120-3dc8872364d01124.md",
-    "length": 4697,
-    "revision": "6d683d0d8a0fa760089697e85e4e7978949c86b8ada59e4e2d81d8a57a76b0b1"
-  },
-  {
-    "id": "20261120-f1a1bb8a4ae577b3",
-    "title": "P16152 [ICPC 2017 NAIPC] Unbalanced Parentheses",
-    "category": "题解",
-    "date": "2026-11-20",
-    "excerpt": "题意 给定一个长度为 n 的括号串，反转一个位置有代价 c_i，求最小代价使得括号串不能在修改至多 k 个位置的情况下变成合法括号串。 n \\le 10^5 思路 简单题，场切了。 首先它给的括号串是没用的，如果是 ) 就把 c_i 取反即可。相当于是把左括号换成右括号，代价是 ",
-    "file": "posts/20261120-f1a1bb8a4ae577b3.md",
-    "length": 2323,
-    "revision": "3e35e6b312dcc80a08a53bb69e88a60a85af319c62452eb8b02c68a836f61708"
-  },
-  {
-    "id": "20261119-7355ac53f97076f7",
-    "title": "CF526G Spiders Evil Plan",
-    "category": "题解",
-    "date": "2026-11-19",
-    "excerpt": "题意 带权树，每次给 x,y，选 y 条路径，使它们的并连通、经过 x，覆盖边权和最大。强制在线。 n \\le 10^5 思路 选 y 条经过 x 的路径等价于选一个以 x 为根 2y 个叶子的联通子树。构造就是将叶子按照 dfn 序排序，隔 k 个的连边即可。 考虑如何对一个 ",
-    "file": "posts/20261119-7355ac53f97076f7.md",
-    "length": 3099,
-    "revision": "8ca8f4ea05a221dbb25b996b133d43a833d4344b89ce78ae177f950d15e28355"
-  },
-  {
-    "id": "20261118-4ea5eac5afac0de3",
-    "title": "P9265 [PA 2022] Chodzenie po linie",
-    "category": "题解",
-    "date": "2026-11-18",
-    "excerpt": "题意 给定一个排列 p，把每个位置看作一个点，每个逆序对连一条无向边。对每个点，求它到同一连通块内所有点的最短距离之和。 n \\le 2 \\times 10^5 思路 挺厉害的题。 先求出所有的 j<i 的贡献，坐标翻转再做一遍就可以得出答案。 若 \\max(p_1 \\dots ",
-    "file": "posts/20261118-4ea5eac5afac0de3.md",
-    "length": 3221,
-    "revision": "2eb1cf15b5e6b28618a79b83e811643423a83c2285549bfe595c27a56e00ad27"
-  },
-  {
-    "id": "20261118-978b2c22997de4a1",
-    "title": "P5327 [ZJOI2019] 语言",
-    "category": "题解",
-    "date": "2026-11-18",
-    "excerpt": "题意 给树上 m 条路径，统计有多少无序点对同时落在至少一条给定路径上。n,m\\le10^5。 思路 先给个我自己的做法： 考虑如果树是一条链怎么做，相当于是矩形加，查询矩形内 0 的数有多少个。扫描线+线段树容易做到 O(n \\log n)。 再考虑一般的情况。考虑树剖，一条路",
-    "file": "posts/20261118-978b2c22997de4a1.md",
-    "length": 6038,
-    "revision": "ee4d8a06bf169ada39f4a8ef01b050038759c724e3b04bee77dfa8fc4770d40e"
-  },
-  {
-    "id": "20261118-0d8f5b2ff36f3e43",
-    "title": "CF809D Hitchhiking in the Baltic States",
-    "category": "题解",
-    "date": "2026-11-18",
-    "excerpt": "题意 给定 n 个城市，第 i 个城市可以在 [l_i,r_i] 内任选一个整数日期访问，也可以跳过。 要求选中的城市编号严格递增，访问日期也严格递增。求最多能访问多少个城市。 思路 简单题。 题意相当于是把每个位置选一个 p_i \\in [l_i,r_i]，求 LIS。 设 f",
-    "file": "posts/20261118-0d8f5b2ff36f3e43.md",
-    "length": 1705,
-    "revision": "99b61760fbe184383239c0cff3e64ef9e80c73c82e9092273cd602dbaee78c2e"
-  },
-  {
-    "id": "20261118-5108f20f1c04d92e",
-    "title": "CF1034D Intervals of Intervals",
-    "category": "题解",
-    "date": "2026-11-18",
-    "excerpt": "题意 给定 n 个数轴区间。每选一对下标 l\\le r，就得到一个价值：第 l 到第 r 个区间的并集长度，重叠部分只算一次。 求所有 \\frac{n(n+1)}2 个下标对中，最大的 k 个价值之和。 n \\le 3 \\times 10^5,a_i \\le 10^9 思路 将 ",
-    "file": "posts/20261118-5108f20f1c04d92e.md",
-    "length": 3045,
-    "revision": "33ba20fe66a0170107c496fd5e415aa2f081735422d723fefdf44e899cea30d7"
-  },
-  {
-    "id": "20261117-54c9b665ca5031b5",
-    "title": "CF1175G Yet Another Partiton Problem",
-    "category": "题解",
-    "date": "2026-11-17",
-    "excerpt": "题意 给定一个数组 a_1, a_2, \\dots, a_n，你需要将其分成 k 个子段。 一个子段 a_l, a_{l+1}, \\dots, a_r 的权值定义为 (r - l + 1) \\cdot \\max\\limits_{l \\le i \\le r}(a_i)。一个划分的权",
-    "file": "posts/20261117-54c9b665ca5031b5.md",
-    "length": 2585,
-    "revision": "394bbc6becabc2c291afc66977b09a3e05493799fa76d9a2ee70ba61f876cb30"
-  },
-  {
-    "id": "20261116-1c8853e3ab57cd2e",
-    "title": "CF1508D Swap Pass",
-    "category": "题解",
-    "date": "2026-11-16",
-    "excerpt": "题意 给定平面上 n 个点，任意三点不共线。点 i 的标签为 a_i，所有标签构成 1\\sim n 的排列。 每次选两个点，交换它们的标签，并画出连接它们的线段。每条线段最多画一次，任意两条线段只能在公共端点处相交。 求任意一组操作，使每个点 i 的标签变为 i。无解输出 -1，",
-    "file": "posts/20261116-1c8853e3ab57cd2e.md",
-    "length": 1856,
-    "revision": "2f2ef1fd9384f7aecacf895358b03cbc53a473e2f566f3c3fe7256a4b0dc2eb3"
-  },
-  {
-    "id": "20261116-beb0c172ae618a4f",
-    "title": "P17608 「RiOI-8」沢渡 ココ",
-    "category": "题解",
-    "date": "2026-11-16",
-    "excerpt": "题意 给定 n 个有编号的点，每个点 u 有点权 a_u。考虑这些点组成的所有有根树，根可以任选。 在一棵树上，初始只知道点 s。每次花费 1，可以用以下任一方式得知点 v： - 直接操作：选一个已知点 u，满足 a_ua_v，且 v 不在 u 的子树内。 - 支点操作：选两个已",
-    "file": "posts/20261116-beb0c172ae618a4f.md",
-    "length": 3236,
-    "revision": "544f676dde440508c102c24897e06f6ab8ee121d4023ec04da017c69f6b01892"
+    "date": "2026-12-07",
+    "excerpt": "题意 给定 n,k,m，对于所有恰好有 k 个逆序对的 n 阶排列，建立小根笛卡尔树。 对每个位置 i，求其在所有这些笛卡尔树中的深度之和，对 m 取模。根节点深度为 1。 n\\le 300,\\ k\\le \\binom n2，m 为质数。 思路 首先把 u 的深度和换成 \\sum",
+    "file": "posts/20261207-437ae48f95d22c64.md",
+    "length": 1815,
+    "revision": "fb028fb1a72e71555eb71f394bdc08ee4c058b36c514ed07f824c6ae6499e3a1"
   },
   {
     "id": "20261204-8b5ea5005c8e3393",
@@ -598,5 +188,445 @@
     "file": "posts/20261123-015c3942d26adbfd.md",
     "length": 2298,
     "revision": "17d934c55c6758de4957ade2737a63c2c47439fe1df0f6737b2eab73c27ff97d"
+  },
+  {
+    "id": "20261120-fdce7a405c3b59ab",
+    "title": "代码源 NOIP Day 9",
+    "category": "题解",
+    "date": "2026-11-20",
+    "excerpt": "T1 题意 给定一个 n\\times m 的方向网格，每个大写字母所在的格子有一个未点亮的光点。 每个光点可以在第 1 到 10^9 秒中任选一秒点亮，从下一秒起，每秒按当前格的方向走一步，永远移动。要求任何一秒移动和点亮结束后，同一格至多有一个已点亮的光点，两个光点同时交换位置",
+    "file": "posts/20261120-fdce7a405c3b59ab.md",
+    "length": 11640,
+    "revision": "77d942ae1a69466365bcc480574d9ac7d72660e6dc6a3e34fa3d1e04e3a6ac91"
+  },
+  {
+    "id": "20261120-3dc8872364d01124",
+    "title": "P10656 [ROI 2017] 学习轨迹 (Day 2)",
+    "category": "题解",
+    "date": "2026-11-20",
+    "excerpt": "题意 给定一棵 n 个点的树和一条有 m 个点的链。树和链上的每个点均有一个颜色和一个非负点权。 保证树上所有点的颜色两两不同，链上所有点的颜色也两两不同；树与链之间可以出现相同颜色。 你需要在树上选择一条简单路径，并在链上选择一段连续区间。两者都可以为空。要求选择的所有点的颜色",
+    "file": "posts/20261120-3dc8872364d01124.md",
+    "length": 4697,
+    "revision": "6d683d0d8a0fa760089697e85e4e7978949c86b8ada59e4e2d81d8a57a76b0b1"
+  },
+  {
+    "id": "20261120-f1a1bb8a4ae577b3",
+    "title": "P16152 [ICPC 2017 NAIPC] Unbalanced Parentheses",
+    "category": "题解",
+    "date": "2026-11-20",
+    "excerpt": "题意 给定一个长度为 n 的括号串，反转一个位置有代价 c_i，求最小代价使得括号串不能在修改至多 k 个位置的情况下变成合法括号串。 n \\le 10^5 思路 简单题，场切了。 首先它给的括号串是没用的，如果是 ) 就把 c_i 取反即可。相当于是把左括号换成右括号，代价是 ",
+    "file": "posts/20261120-f1a1bb8a4ae577b3.md",
+    "length": 2323,
+    "revision": "3e35e6b312dcc80a08a53bb69e88a60a85af319c62452eb8b02c68a836f61708"
+  },
+  {
+    "id": "20261119-7355ac53f97076f7",
+    "title": "CF526G Spiders Evil Plan",
+    "category": "题解",
+    "date": "2026-11-19",
+    "excerpt": "题意 带权树，每次给 x,y，选 y 条路径，使它们的并连通、经过 x，覆盖边权和最大。强制在线。 n \\le 10^5 思路 选 y 条经过 x 的路径等价于选一个以 x 为根 2y 个叶子的联通子树。构造就是将叶子按照 dfn 序排序，隔 k 个的连边即可。 考虑如何对一个 ",
+    "file": "posts/20261119-7355ac53f97076f7.md",
+    "length": 3099,
+    "revision": "8ca8f4ea05a221dbb25b996b133d43a833d4344b89ce78ae177f950d15e28355"
+  },
+  {
+    "id": "20261118-4ea5eac5afac0de3",
+    "title": "P9265 [PA 2022] Chodzenie po linie",
+    "category": "题解",
+    "date": "2026-11-18",
+    "excerpt": "题意 给定一个排列 p，把每个位置看作一个点，每个逆序对连一条无向边。对每个点，求它到同一连通块内所有点的最短距离之和。 n \\le 2 \\times 10^5 思路 挺厉害的题。 先求出所有的 j<i 的贡献，坐标翻转再做一遍就可以得出答案。 若 \\max(p_1 \\dots ",
+    "file": "posts/20261118-4ea5eac5afac0de3.md",
+    "length": 3221,
+    "revision": "2eb1cf15b5e6b28618a79b83e811643423a83c2285549bfe595c27a56e00ad27"
+  },
+  {
+    "id": "20261118-978b2c22997de4a1",
+    "title": "P5327 [ZJOI2019] 语言",
+    "category": "题解",
+    "date": "2026-11-18",
+    "excerpt": "题意 给树上 m 条路径，统计有多少无序点对同时落在至少一条给定路径上。n,m\\le10^5。 思路 先给个我自己的做法： 考虑如果树是一条链怎么做，相当于是矩形加，查询矩形内 0 的数有多少个。扫描线+线段树容易做到 O(n \\log n)。 再考虑一般的情况。考虑树剖，一条路",
+    "file": "posts/20261118-978b2c22997de4a1.md",
+    "length": 6038,
+    "revision": "ee4d8a06bf169ada39f4a8ef01b050038759c724e3b04bee77dfa8fc4770d40e"
+  },
+  {
+    "id": "20261118-0d8f5b2ff36f3e43",
+    "title": "CF809D Hitchhiking in the Baltic States",
+    "category": "题解",
+    "date": "2026-11-18",
+    "excerpt": "题意 给定 n 个城市，第 i 个城市可以在 [l_i,r_i] 内任选一个整数日期访问，也可以跳过。 要求选中的城市编号严格递增，访问日期也严格递增。求最多能访问多少个城市。 思路 简单题。 题意相当于是把每个位置选一个 p_i \\in [l_i,r_i]，求 LIS。 设 f",
+    "file": "posts/20261118-0d8f5b2ff36f3e43.md",
+    "length": 1705,
+    "revision": "99b61760fbe184383239c0cff3e64ef9e80c73c82e9092273cd602dbaee78c2e"
+  },
+  {
+    "id": "20261118-5108f20f1c04d92e",
+    "title": "CF1034D Intervals of Intervals",
+    "category": "题解",
+    "date": "2026-11-18",
+    "excerpt": "题意 给定 n 个数轴区间。每选一对下标 l\\le r，就得到一个价值：第 l 到第 r 个区间的并集长度，重叠部分只算一次。 求所有 \\frac{n(n+1)}2 个下标对中，最大的 k 个价值之和。 n \\le 3 \\times 10^5,a_i \\le 10^9 思路 将 ",
+    "file": "posts/20261118-5108f20f1c04d92e.md",
+    "length": 3045,
+    "revision": "33ba20fe66a0170107c496fd5e415aa2f081735422d723fefdf44e899cea30d7"
+  },
+  {
+    "id": "20261117-54c9b665ca5031b5",
+    "title": "CF1175G Yet Another Partiton Problem",
+    "category": "题解",
+    "date": "2026-11-17",
+    "excerpt": "题意 给定一个数组 a_1, a_2, \\dots, a_n，你需要将其分成 k 个子段。 一个子段 a_l, a_{l+1}, \\dots, a_r 的权值定义为 (r - l + 1) \\cdot \\max\\limits_{l \\le i \\le r}(a_i)。一个划分的权",
+    "file": "posts/20261117-54c9b665ca5031b5.md",
+    "length": 2585,
+    "revision": "394bbc6becabc2c291afc66977b09a3e05493799fa76d9a2ee70ba61f876cb30"
+  },
+  {
+    "id": "20261116-1c8853e3ab57cd2e",
+    "title": "CF1508D Swap Pass",
+    "category": "题解",
+    "date": "2026-11-16",
+    "excerpt": "题意 给定平面上 n 个点，任意三点不共线。点 i 的标签为 a_i，所有标签构成 1\\sim n 的排列。 每次选两个点，交换它们的标签，并画出连接它们的线段。每条线段最多画一次，任意两条线段只能在公共端点处相交。 求任意一组操作，使每个点 i 的标签变为 i。无解输出 -1，",
+    "file": "posts/20261116-1c8853e3ab57cd2e.md",
+    "length": 1856,
+    "revision": "2f2ef1fd9384f7aecacf895358b03cbc53a473e2f566f3c3fe7256a4b0dc2eb3"
+  },
+  {
+    "id": "20261116-beb0c172ae618a4f",
+    "title": "P17608 「RiOI-8」沢渡 ココ",
+    "category": "题解",
+    "date": "2026-11-16",
+    "excerpt": "题意 给定 n 个有编号的点，每个点 u 有点权 a_u。考虑这些点组成的所有有根树，根可以任选。 在一棵树上，初始只知道点 s。每次花费 1，可以用以下任一方式得知点 v： - 直接操作：选一个已知点 u，满足 a_ua_v，且 v 不在 u 的子树内。 - 支点操作：选两个已",
+    "file": "posts/20261116-beb0c172ae618a4f.md",
+    "length": 3236,
+    "revision": "544f676dde440508c102c24897e06f6ab8ee121d4023ec04da017c69f6b01892"
+  },
+  {
+    "id": "20261113-c810d3a014524aaa",
+    "title": "P17610 「RiOI-8」月代 ユキ",
+    "category": "题解",
+    "date": "2026-11-13",
+    "excerpt": "题意 给定 n 个互不相同的正整数，求所有子集的最小公倍数 \\operatorname{lcm} 共有多少种不同的值。空集的 \\operatorname{lcm} 规定为 1。 每组数据输出答案对 10^9+7 取模的结果。 T\\le 10，n,a_i\\le 1600 思路 这题",
+    "file": "posts/20261113-c810d3a014524aaa.md",
+    "length": 4414,
+    "revision": "29731453478f5be739310d29a4c258c06ca18506f5f7e8e789c5ff10bf8c4ddb"
+  },
+  {
+    "id": "20261113-1bf52421e8415cef",
+    "title": "P17598 「RiOI-8」二階堂 ヒロ",
+    "category": "题解",
+    "date": "2026-11-13",
+    "excerpt": "题意 给定长度为 n 的序列 a 和一个 n\\times n 的 01 矩阵 F。每次询问区间 [l,r]，求其中有多少个有序下标对 (i,j) 满足 F_{a_i,a_j}=1。 允许 i=j。当 i\\ne j 时，(i,j) 和 (j,i) 分别判断，因为 F 可能不对称。 ",
+    "file": "posts/20261113-1bf52421e8415cef.md",
+    "length": 3257,
+    "revision": "49f1aaa693f12a1beb8e9dc5b9655295c4db9160fab807775d54c207dbbe5240"
+  },
+  {
+    "id": "20261113-8bf61fe153dfbeb9",
+    "title": "P17603 「RiOI-8」宝生 マーゴ",
+    "category": "题解",
+    "date": "2026-11-13",
+    "excerpt": "题意 给定长度为 n 的序列 b，其中 0 表示通配符。另有一个随机序列 a，每个 a_i 独立等概率取 1\\sim m 中的整数。 你只能根据 b 选出若干个互不相交的长度为 m 的区间。若某个所选区间内的 a_i 恰好构成 1\\sim m 的一个排列，且所有非零的 b_i 都",
+    "file": "posts/20261113-8bf61fe153dfbeb9.md",
+    "length": 3296,
+    "revision": "bef81b57dd3266a809034a95dd1950705d31d70b22fc77aadf7ba7cd86162bed"
+  },
+  {
+    "id": "20261111-91eb09db76de0f41",
+    "title": "P11691 [Ynoi Hard Round 2025] 《十字神名的预言者》慈悲（色彩）",
+    "category": "题解",
+    "date": "2026-11-11",
+    "excerpt": "题意 有 n 个带权点和 m 个按编号排列的半平面。每次询问 [l,r]，求同时满足第 l 到第 r 个半平面限制的所有点的权值和。权值是黑盒 Data，所有询问合计最多调用 4\\times10^7 次加减法。 n \\le 2\\times 10^5,m \\le 10^4,q \\l",
+    "file": "posts/20261111-91eb09db76de0f41.md",
+    "length": 7106,
+    "revision": "7d2705e7eea9ab673fe0533e05383da1b7af72fb604d918d2eaead9a869ec38d"
+  },
+  {
+    "id": "20261109-7d563e31c8d1cf26",
+    "title": "P17858 「GLR-R5」处暑 / defervit",
+    "category": "题解",
+    "date": "2026-11-09",
+    "excerpt": "题意 给定一个 n\\times m 的网格，每格有颜色和权值，初始权值均为 0。颜色相同且四连通的格子构成一个连通块。 支持 q 次操作： 1. 修改某个格子的颜色，权值不变。 2. 将某个格子所在连通块的所有点权增加 z。 3. 查询某个格子所在连通块的点权和。 4. 查询第 ",
+    "file": "posts/20261109-7d563e31c8d1cf26.md",
+    "length": 4623,
+    "revision": "19e7a42ca77045166d3213bb17ddcd32097d661ea7c6797dddfd9277760b23d9"
+  },
+  {
+    "id": "20261107-e1dfd6b4103a5510",
+    "title": "P5519 [MtOI2019] 埋骨于弘川",
+    "category": "题解",
+    "date": "2026-11-07",
+    "excerpt": "题意 定义 f(x,y) = \\begin{cases} 2 & , x=1 \\\\ 2^x& , 2\\le x \\le 42,y = 0 \\\\ \\prod\\limits_{i=1}^{42} f(x-i,y)^i & , x \\ge 43,y = 0 \\\\ f(x-1,y)f(x",
+    "file": "posts/20261107-e1dfd6b4103a5510.md",
+    "length": 4299,
+    "revision": "0c248c73b35b93dbf52833e604935c786893f09a9f113bb212835a56b82b5ec6"
+  },
+  {
+    "id": "20261107-a75779514e09b56c",
+    "title": "常系数齐次线性递推",
+    "category": "算法笔记",
+    "date": "2026-11-07",
+    "excerpt": "思路 设生成函数 A(x)=\\sum_{i\\ge0}a_ix^i，令 Q(x)=1-\\sum_{i=1}^k f_ix^i 由递推式，对 i\\ge k 有 [x^i](A(x)Q(x))=0。因此 A(x)=P(x)/Q(x)，其中分子只需用初值计算： P(x)=\\left(\\s",
+    "file": "posts/20261107-a75779514e09b56c.md",
+    "length": 2615,
+    "revision": "c516f13a8de3c2932b634515c536253771ae514d73217935db26fc340886a3ff"
+  },
+  {
+    "id": "20261107-7da63bab232b4d92",
+    "title": "P5850 calc加强版",
+    "category": "题解",
+    "date": "2026-11-07",
+    "excerpt": "题意 给定 k,m，对于每个 n=1,\\ldots,m： 从 1,\\ldots,k 中选出 n 个互不相同的数并排列，求所有这些序列的元素乘积之和，对 998244353 取模。 m \\le 5 \\times 10^5,k < 998244353 思路 简单题。 先把序列变无序，",
+    "file": "posts/20261107-7da63bab232b4d92.md",
+    "length": 1386,
+    "revision": "eb2aab2c8e6e09395d2195d7c67c75c90d2574b5f5cea5ffc1f0ed7f9189af24"
+  },
+  {
+    "id": "20261106-b14a8ccde815b848",
+    "title": "CF923E Perpetual Subtraction",
+    "category": "题解",
+    "date": "2026-11-06",
+    "excerpt": "题意 最初黑板上写有一个数字 x。你需要重复以下操作若干次： 1. 取下当前黑板上的数字 x 并擦除； 2. 从区间 [0,x]（包含 x）中均匀随机选择一个整数，并将其写在黑板上。 给定初始数字的概率分布和操作次数，求经过 m 次操作后，最终数字的概率分布。 n \\le 10^",
+    "file": "posts/20261106-b14a8ccde815b848.md",
+    "length": 1540,
+    "revision": "58becf3ee391db179a2a9b1b0ec41af15a876f4b972eb799b06a15fc086dc67e"
+  },
+  {
+    "id": "20261106-5d5d127be6e3027b",
+    "title": "CF891E Lust",
+    "category": "题解",
+    "date": "2026-11-06",
+    "excerpt": "题意 给定 n 个数，进行 k 次操作。 每次等概率随机选一个位置 x，将其余所有数的乘积加入答案，然后令 a_x 减 1。 求最终答案的期望，对 10^9+7 取模。 n \\le 5\\times 10^3,k \\le 10^9 思路 观察一次操作乘积的变化： \\prod_i a",
+    "file": "posts/20261106-5d5d127be6e3027b.md",
+    "length": 1438,
+    "revision": "30ffd146899f3d8cfd6e204f4b614f0b1106c8e61f9b68dd546c5c2371820887"
+  },
+  {
+    "id": "20261106-bede6cc68032a52e",
+    "title": "P6633 [ZJOI2020] 抽卡",
+    "category": "题解",
+    "date": "2026-11-06",
+    "excerpt": "题意 有 m 种卡牌，编号为 a_1,\\dots,a_m。 每次独立、等概率抽到其中一种，重复抽到不增加已有卡牌。 不断抽卡，直到拥有的卡牌中包含 k 个连续整数编号，求抽卡次数的期望，对 998244353 取模。 1 \\le m \\le 2×10^5,1 \\le a_i \\l",
+    "file": "posts/20261106-bede6cc68032a52e.md",
+    "length": 3656,
+    "revision": "979cf364725889e4bbf42f7d1bac363aa2807a5fa45cd410dae0cd933ec60352"
+  },
+  {
+    "id": "20261106-18fefe0478af46ed",
+    "title": "CF623E Transforming Sequence",
+    "category": "题解",
+    "date": "2026-11-06",
+    "excerpt": "题意 给定 n,k，求有多少个长度为 n 的序列，满足每个 a_i\\in[1,2^k-1]，且序列 a 的前缀按位或严格递增。答案对 10^9+7 取模。 n, k \\le 3 \\times 10^4 思路 www，sxy 说这题太直接了。我还不会做。 n k 必然无解。 设 f",
+    "file": "posts/20261106-18fefe0478af46ed.md",
+    "length": 3050,
+    "revision": "16ab8c6c434bc4528dc6268d0c20d02d5822017ff07f2276551d0c7f8244d7f9"
+  },
+  {
+    "id": "20261106-ccf6ec8af5fd861f",
+    "title": "CF755G PolandBall and Many Other Balls",
+    "category": "题解",
+    "date": "2026-11-06",
+    "excerpt": "题意 给定一排 n 个球。从中选出恰好 m 个互不重叠的组，每组包含一个球或两个相邻的球，允许有球不被选。对每个 m=1,2,\\ldots,k，求分组方案数，答案对 998244353 取模。 n \\le 10^9,k<2^{15} 思路 设计 DP 状态 f_{i,j} 表示前",
+    "file": "posts/20261106-ccf6ec8af5fd861f.md",
+    "length": 1147,
+    "revision": "47353af73df0bf7bb34cfa2e4a4fde6a87d24e2da54f9fc795a9740ab04efa78"
+  },
+  {
+    "id": "20261029-231b046a52d3a787",
+    "title": "P17505 [ICPC 2026 Wuhan I] Iroha and the Kingdom of Construction",
+    "category": "题解",
+    "date": "2026-10-29",
+    "excerpt": "题意 给定一个长度为 2n 的随机序列，其中 1\\sim n 各出现两次。 按顺序将每个数放入至多 260 个栈中的一个。之后，每次可以选择两个不同的栈，若栈顶相同，就同时弹出。 构造每个数所属的栈，使所有数最终都能被消除。只需输出分配方案，无需输出消除过程。 n\\le 5\\ti",
+    "file": "posts/20261029-231b046a52d3a787.md",
+    "length": 1255,
+    "revision": "58aacac3d510b66a9bedda55f0b39303a4c1b8490d00ac0583477a8448f7edb8"
+  },
+  {
+    "id": "20261028-d6dde2a5bd544dcb",
+    "title": "P11695 [JRKSJ ExR] 昼寝",
+    "category": "题解",
+    "date": "2026-10-28",
+    "excerpt": "题意 给定 n,m，你需要维护一个 [1,n) 的数轴上区间的初始为空的可重集合，支持三种操作共 m 次： 1. 插入一个区间 [l,r)。 2. 删除第 t 次操作插入的区间。 3. 给出一个区间 [l,r)，判断当前可重集合是否存在一个子集，使得子集中所有区间的并恰好是 [l",
+    "file": "posts/20261028-d6dde2a5bd544dcb.md",
+    "length": 5522,
+    "revision": "54578f57661af0acc8adaaa6b7a7be2b348e91c500230e3ff88a631fa3ca5e41"
+  },
+  {
+    "id": "20261028-66d49a8ffec1930c",
+    "title": "P17786 小糸侑不是罪过",
+    "category": "题解",
+    "date": "2026-10-28",
+    "excerpt": "题意 给定 n 个带权点，枚举所有满足 根为 1，且每个点的父亲编号小于自身编号 的树。 对每棵树，每个非叶子节点只保留通向编号最大的儿子的边，将树拆成若干条链。 每条链的权值为 \\sum_{x\\text{ 在链上}}(val_x+1), 整棵树的价值为所有链的权值之积。 求所有",
+    "file": "posts/20261028-66d49a8ffec1930c.md",
+    "length": 2122,
+    "revision": "1b1e560aa64ffa473e6a4a5e38f487c42043ab7774658935aa992fe02e65af3a"
+  },
+  {
+    "id": "20261028-8345f13d62a6c276",
+    "title": "P8323 『JROI-4』傀影与猩红孤钻",
+    "category": "题解",
+    "date": "2026-10-28",
+    "excerpt": "题意 给定一个 d 层的有向图，边只从第 i 层连向第 i+1 层，重边只算一次。 每个点 u 对应一个多项式 F_u(x)。第一层的多项式已知，次数不超过 2；其余点满足 F_u(x)=\\sum_{v\\to u}\\bigl(F_v(x^2)\\bigr)^2. 每次询问给出 u,",
+    "file": "posts/20261028-8345f13d62a6c276.md",
+    "length": 2334,
+    "revision": "982228f71c7079a31258bc23b1fd71a97203b11ca20a88e1c4045b5972bf00c9"
+  },
+  {
+    "id": "20261027-44c36f3850f33e28",
+    "title": "P17788 樽见不是罪过",
+    "category": "题解",
+    "date": "2026-10-27",
+    "excerpt": "题意 给定 n,k 和数组 x_0,\\dots,x_{k-1}。 枚举所有长度不限的正整数序列 A，要求： - 元素之和为 n； - A_i 是 x_{i\\bmod k} 的二进制子集。 每个序列的贡献为首尾相接后，所有相邻两数之和的乘积： \\prod_{i=0}^{|A|-1}",
+    "file": "posts/20261027-44c36f3850f33e28.md",
+    "length": 2485,
+    "revision": "390a921d3ff0447e24a762f273d3833cd1411e526a745ce3421a27a837c5e267"
+  },
+  {
+    "id": "20261026-bccc158a62ccc617",
+    "title": "P16500 【MX-S14-T3】「KWOI R2」XOR and Sum of Subsets",
+    "category": "题解",
+    "date": "2026-10-26",
+    "excerpt": "题意 给定 n 和序列 a_{0\\sim 2^n-1}，q 次询问，每次给出一个大小为 k 的可重集 S，求： \\sum_{T\\sube S}a_{\\bigoplus_{x\\in T}x} 答案对 998244353 取模。 - 1\\le n\\le 20； - 1\\le q\\le",
+    "file": "posts/20261026-bccc158a62ccc617.md",
+    "length": 3332,
+    "revision": "025c404e1090422ed80f023261206520d413c1bda7f48b33b19fde93ea3e07c3"
+  },
+  {
+    "id": "20261024-21647fed9223ed2a",
+    "title": "P9197 [JOI Open 2016] 摩天大楼 / Skyscraper",
+    "category": "题解",
+    "date": "2026-10-24",
+    "excerpt": "题意 将互不相同的 N 个整数 A_1, A_2, \\cdots, A_N 按照一定顺序排列。 假设排列为 f_1, f_2, \\cdots, f_N，要求：| f_1 - f_2| + | f_2 - f_3| + \\cdots + | f_{N-1} - f_N| \\leq ",
+    "file": "posts/20261024-21647fed9223ed2a.md",
+    "length": 1619,
+    "revision": "4e5bc09d79b31294c86148f255453fa6cad6cf8f764953927b910a7c6aa2abd7"
+  },
+  {
+    "id": "20261023-8334b9631acc59c4",
+    "title": "P11959 「ZHQOI R1」诗歌",
+    "category": "题解",
+    "date": "2026-10-23",
+    "excerpt": "思路 注意到一个字符串是动听的充要条件是对于所有的 s_i = s_j，j - i \\ge m + 3。我们可以对每个 x \\in U 分别计算答案。考虑 DP，设计状态 f_i 表示 i + 1 可以填 x 的方案数。转移考虑是不是 i+1 才刚刚能填 x，若之前就能填 x，有",
+    "file": "posts/20261023-8334b9631acc59c4.md",
+    "length": 1348,
+    "revision": "433f0299c8bd93396c68354c46822c12e3140ccad864035a353dcd75b8152a5c"
+  },
+  {
+    "id": "5b874d8c-f05a-416d-81fb-4f0770d5fa9b",
+    "title": "[ZJOI2022] 树",
+    "category": "题解",
+    "date": "2026-10-23",
+    "excerpt": "题意 求有多少种两棵树满足，第一棵树的 fa_i < i，第二棵树的 fa_i i，且每个点恰好在其中一棵树内是叶子。答案对 M 取模。 思路 设 f(S) 为第一棵树非叶子结点集合为 S 的方案数，g(S) 为第二棵树的。那么： ans = \\sum_{S \\cup T = {",
+    "file": "posts/5b874d8c-f05a-416d-81fb-4f0770d5fa9b.md",
+    "length": 1938,
+    "revision": "6bb5b4774ad50d600a7d11e37ac7de278edba790523b771c08f29760575f3353"
+  },
+  {
+    "id": "hello-world",
+    "title": "你好，世界！",
+    "category": "生活随记",
+    "date": "2026-10-23",
+    "excerpt": "这是我的第一篇博客。在这里记录算法、题解与学习生活，慢慢积累自己的小小宇宙。",
+    "file": "posts/hello-world.md",
+    "length": 90,
+    "revision": "82acbfc82d1bb2788a702c681f4c1e008d60ee9a5661875d0dbd88647ffb83c9"
+  },
+  {
+    "id": "20261023-b175c16a118f421a",
+    "title": "[HEOI2016/TJOI2016] 字符串",
+    "category": "题解",
+    "date": "2026-10-23",
+    "excerpt": "题意 给定一个长为 n 的字符串，m 次询问 s[a..b] 的所有子串和 s[c..d] 的最长公共前缀的最大值。 1 \\le n, m \\le 10^5 思路 二分答案，转为判定 s[c..c+mid-1] 是否在 s[a..b] 中出现过。建出 SAM，倍增跳父亲找到 s[",
+    "file": "posts/20261023-b175c16a118f421a.md",
+    "length": 2696,
+    "revision": "8e309236e550d6ac25f026f0198c2e952cf3a35173bfb0c365f5e8a9aa6170d4"
+  },
+  {
+    "id": "20261024-01d225a0f2760385",
+    "title": "[NOI2018] 你的名字",
+    "category": "题解",
+    "date": "2026-10-24",
+    "excerpt": "题意 给定一个字符串 S，有 Q 次询问。 每次给出字符串 T 和区间 [l,r]，求 T 中有多少个本质不同的非空子串，没有在 S[l\\ldots r] 中出现过。 其中，本质不同指字符串内容不同，相同子串出现多次只算一次。 数据范围：|S|\\le 5\\times10^5，Q\\",
+    "file": "posts/20261024-01d225a0f2760385.md",
+    "length": 3832,
+    "revision": "e428fe02ab349645b1b16cbb5d3ef0c9ac1056b326e8232f428f87185752b2a0"
+  },
+  {
+    "id": "20261025-1a7df46e0c4f1598",
+    "title": "[SNOI2024] 公交线路",
+    "category": "题解",
+    "date": "2026-10-25",
+    "excerpt": "题意 给定一棵 n 个点的树，可以选择若干条端点不同的简单路径作为公交线路。 乘坐一条线路，可以在这条路径上的任意两点之间移动。要求任意两点之间都能通过至多两条线路（即最多换乘一次）到达。 求满足条件的线路集合数量，对 998244353 取模。n\\le 3000。 思路 记 u",
+    "file": "posts/20261025-1a7df46e0c4f1598.md",
+    "length": 2937,
+    "revision": "fb667a129fb40a399930eba5b6d445d0401676128dacec65c53c8dc42ee91530"
+  },
+  {
+    "id": "20261115-4b8ca3b41dde29a3",
+    "title": "P13242 「2.48sOI R1」你的名字",
+    "category": "题解",
+    "date": "2026-11-15",
+    "excerpt": "题意 给定 (s_i,a_i)_{i=1}^{n} 和字符串 t。每次询问 (l_1,r_1,l_2,r_2)，求 \\sum_{i=l_1}^{r_1} \\operatorname{occ}\\!\\left(s_i,\\,t[l_2,r_2]\\right) \\cdot \\min_{l",
+    "file": "posts/20261115-4b8ca3b41dde29a3.md",
+    "length": 7390,
+    "revision": "0c388c70e7d17b8ac90497c9405193a962f4c62f4e2bd4f3c583df7d2732fcc4"
+  },
+  {
+    "id": "20261122-7da94dbc29cb5094",
+    "title": "P4240 毒瘤之神的考验",
+    "category": "题解",
+    "date": "2026-11-22",
+    "excerpt": "题意 T 次询问 \\left( \\sum_{i=1}^n \\sum_{j=1}^m \\varphi(ij) \\right)\\! \\bmod 998244353 n, m \\le 10^5, T \\le 10^4 思路 简单题。 设 d = (i,j)，有 \\varphi(ij)=",
+    "file": "posts/20261122-7da94dbc29cb5094.md",
+    "length": 3389,
+    "revision": "4b6f6d3740bc0675fa54065d0ae1d37777d0503b9fc414286d3e5c43707e7b1b"
+  },
+  {
+    "id": "20261206-284c923ac7f52b6e",
+    "title": "P4321 随机漫游",
+    "category": "题解",
+    "date": "2026-12-06",
+    "excerpt": "题意 给定一张 N 个点、E 条边的无向连通简单图。 M 次询问，每次给定一个点集 S 和起点 s。 从 s 出发，每一步等概率随机选择一个相邻点走过去，求访问 S 中所有点至少一次所需的期望步数。 答案对 998244353 取模。 N\\le 18,\\ M\\le 10^5。 思",
+    "file": "posts/20261206-284c923ac7f52b6e.md",
+    "length": 2359,
+    "revision": "612611b8dc78dc155d9392b94756aa2d4e7bbde1e92bdce431a7047bf1b88623"
+  },
+  {
+    "id": "20261206-7efd66a00d0710d4",
+    "title": "# P3706 [SDOI2017] 硬币游戏",
+    "category": "题解",
+    "date": "2026-12-06",
+    "excerpt": "题意 给定 n 个两两不同、长度均为 m 的 01 串。 每次独立等概率生成一个 0 或 1，追加到序列末尾。当任意一个给定串首次作为连续子串出现时，立即停止。 求每个给定串最先出现的概率。 1\\le n,m\\le 300，绝对误差不超过 10^{-6}。 思路 这题跟 P454",
+    "file": "posts/20261206-7efd66a00d0710d4.md",
+    "length": 1920,
+    "revision": "3337e1c7a5a1fa11581792610fbb49f4b12435322680a0fadeddcf84fcccbb67"
+  },
+  {
+    "id": "20261206-4f8e8eea3e6c48fa",
+    "title": "P5572 [CmdOI2019] 简单的数论题",
+    "category": "题解",
+    "date": "2026-12-06",
+    "excerpt": "题意 给出 n,m 求下列式子的值 ： \\sum\\limits_{i=1}^n\\sum\\limits_{j=1}^m \\varphi\\left(\\dfrac{{\\rm lcm}(i,j)}{\\gcd(i,j)}\\right) \\bmod 23333 n,m,T \\le 5 \\ti",
+    "file": "posts/20261206-4f8e8eea3e6c48fa.md",
+    "length": 3080,
+    "revision": "bf6e10f8cf12a30e0102518d1e83daeba67ef04fdeebe3ec087da5bd0b761d9f"
+  },
+  {
+    "id": "20261206-a9ee83fab760cbbe",
+    "title": "P4548 [CTSC2006] 歌唱王国",
+    "category": "题解",
+    "date": "2026-12-06",
+    "excerpt": "题意 每次从 [1,n] 中独立等概率随机生成一个整数，追加到序列末尾。 给定 t 个模式串，对于每个模式串 s_i，独立求出其第一次作为连续子串出现时，生成序列的期望长度。 答案对 10^4 取模，不足四位补前导零。 n,m_i\\le 10^5,\\ t\\le 50。 思路 考虑",
+    "file": "posts/20261206-a9ee83fab760cbbe.md",
+    "length": 1079,
+    "revision": "3d50a218a422078a20e66be747f304974992b0f20ef6614b36535614a643ea49"
+  },
+  {
+    "id": "20261205-b58bfda92a4f312a",
+    "title": "P2162 [SHOI2007] 宝石纪念币",
+    "category": "题解",
+    "date": "2026-12-05",
+    "excerpt": "题意 给定一个奇数 n，用 17 种颜色对一个长度为 n 的环染色，要求每种颜色至少出现一次。 旋转后相同的染色方案视为相同，翻转则不算。 求本质不同的染色方案数，对 10^{120} 取模，输出时补足 120 位。 1\\le n<10^9。 思路 ~~Pólya 板子为啥评黑。",
+    "file": "posts/20261205-b58bfda92a4f312a.md",
+    "length": 2811,
+    "revision": "c7e1507e79a8cc6f253fc61e5e64c5f798945138ad59f11d9e1538f7782bc3db"
   }
 ]

@@ -1,5 +1,15 @@
 [
   {
+    "id": "20261212-463a90c443346709",
+    "title": "P14513 [NFLSPC #8] 追忆desuwa",
+    "category": "题解",
+    "date": "2026-12-12",
+    "excerpt": "题意 请注意本题特殊的空间限制。 给定 m 个三元组 (l,r,v)。 有 q 个操作，每次给出 x,y，表示查询 l\\le x\\le r 且 v\\le y 的三元组中，v 的最大值是多少。 如果不存在满足条件的三元组，输出 0。 本题强制在线。 m,q \\le 10^6。空间限",
+    "file": "posts/20261212-463a90c443346709.md",
+    "length": 2269,
+    "revision": "b6ecc78b35629536eb46cea8667ae9376d7c4fb5ad663f436d4ae573ff8dc679"
+  },
+  {
     "id": "20261209-db2d91ab9a93a3f5",
     "title": "P2599 [ZJOI2009] 取石子游戏",
     "category": "题解",
